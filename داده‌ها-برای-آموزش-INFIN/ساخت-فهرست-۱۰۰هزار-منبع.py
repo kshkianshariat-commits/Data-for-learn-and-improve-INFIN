@@ -174,7 +174,6 @@ def main() -> int:
             limit=None,
             full=True,
             sort="downloads",
-            direction=-1,
         ):
             scanned += 1
             if args.max_scan and scanned > args.max_scan:
