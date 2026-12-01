@@ -1,83 +1,145 @@
 #!/usr/bin/env python3
-"""
-INFIN dataset catalogue builder.
-Collects metadata and direct dataset links from the public Hugging Face Hub API.
-It does NOT download dataset payloads and does NOT approve any dataset for training.
+"""Build a real catalogue of 1,000 large Hugging Face dataset repositories.
+
+Uses only the public Hub metadata API. It does NOT download payloads, and it
+never treats a repository's presence as permission to train on its contents.
+A dataset qualifies as "large" only when Hub metadata declares >=1M rows or
+at least 100 MB of dataset/download bytes. These are screening thresholds,
+not proof of usefulness or legal permission.
 """
 import argparse, json, time, urllib.parse, urllib.request, urllib.error
 from datetime import datetime, timezone
+from pathlib import Path
 
 API = "https://huggingface.co/api/datasets"
 QUERIES = [
- "text corpus","web text","multilingual","Persian","Farsi","Arabic","English",
- "code","programming","software engineering","math","mathematics","reasoning",
- "science","academic papers","instruction","conversation","chat","preference",
- "image caption","vision language","image text","OCR","document understanding",
- "speech","audio","ASR","TTS","multilingual speech","video","video caption",
- "3D","robotics","geospatial","time series","tabular","question answering",
- "education","books","encyclopedia","translation","summarization","synthetic data"
+ "web text corpus", "pretraining corpus", "multilingual text", "English text corpus",
+ "Persian Farsi corpus", "Arabic text corpus", "Chinese text corpus", "Hindi text corpus",
+ "books corpus", "Wikipedia", "Common Crawl", "scientific papers", "academic papers",
+ "math reasoning", "mathematics", "science dataset", "physics chemistry biology",
+ "programming code", "software engineering", "code generation", "GitHub code",
+ "instruction dataset", "chat conversation", "question answering", "translation",
+ "summarization", "image caption", "vision language", "image text", "OCR documents",
+ "document understanding", "speech recognition", "ASR speech", "multilingual audio",
+ "text to speech", "audio understanding", "video caption", "video understanding",
+ "3D assets", "robotics dataset", "geospatial satellite", "time series", "tabular data",
+ "medical text", "legal text", "education dataset", "multimodal dataset",
+ "human preference dataset", "reinforcement learning environment"
 ]
-def get_json(url):
-    req=urllib.request.Request(url,headers={"User-Agent":"INFIN-Dataset-Catalog/1.0 (metadata discovery; no payload download)"})
-    with urllib.request.urlopen(req,timeout=45) as r:
-        return json.load(r)
+LARGE_ROW_TAGS = {
+ "size_categories:1M<n<10M", "size_categories:10M<n<100M",
+ "size_categories:100M<n<1B", "size_categories:1B<n<10B",
+ "size_categories:10B<n<100B", "size_categories:100B<n<1T",
+ "size_categories:n>1T"
+}
+BENCHMARK_WORDS = ("benchmark", "leaderboard", "test-set", "test_set", "eval-only")
+
+def get_json(url, retries=4):
+    for attempt in range(retries):
+        req = urllib.request.Request(url, headers={"User-Agent":"INFIN-Dataset-Catalog/2.0"})
+        try:
+            with urllib.request.urlopen(req, timeout=60) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 500, 502, 503, 504) and attempt < retries-1:
+                time.sleep(2 ** attempt)
+                continue
+            raise
+    return []
+
+def bytes_from_card(card):
+    values=[]
+    def walk(x):
+        if isinstance(x, dict):
+            for k,v in x.items():
+                if k in ("download_size","dataset_size","num_bytes") and isinstance(v,(int,float)):
+                    values.append(int(v))
+                walk(v)
+        elif isinstance(x,list):
+            for v in x: walk(v)
+    walk(card)
+    return max(values) if values else None
+
+def row_size(tags):
+    for tag in tags:
+        if tag in LARGE_ROW_TAGS:
+            return tag.split(":",1)[1]
+    return None
 
 def main():
-    p=argparse.ArgumentParser()
-    p.add_argument("--target",type=int,default=500)
-    p.add_argument("--per-query",type=int,default=100)
-    p.add_argument("--output",default="dataset_catalog_500.json")
-    p.add_argument("--pause",type=float,default=0.25)
-    a=p.parse_args()
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--target",type=int,default=1000)
+    parser.add_argument("--output",default="dataset_catalog_1000.json")
+    parser.add_argument("--pause",type=float,default=.35)
+    parser.add_argument("--min-downloads",type=int,default=0)
+    args=parser.parse_args()
+
     records={}
-    for q in QUERIES:
-        if len(records)>=a.target: break
-        params={"search":q,"limit":min(max(a.per_query,1),100),"sort":"downloads","direction":"-1","full":"true"}
+    for query in QUERIES:
+        params={"search":query,"limit":100,"sort":"downloads","direction":"-1","full":"true"}
         url=API+"?"+urllib.parse.urlencode(params)
         try:
             rows=get_json(url)
-        except Exception as e:
-            print("WARN",q,str(e))
-            time.sleep(1.0)
+        except Exception as error:
+            print("WARN",query,str(error))
             continue
-        for x in rows:
-            rid=x.get("id")
-            if not rid or rid in records: continue
-            card=x.get("cardData") or {}
-            tags=x.get("tags") or []
-            records[rid]={
-              "id":rid,
-              "url":"https://huggingface.co/datasets/"+rid,
-              "discovered_by":q,
-              "downloads":x.get("downloads"),
-              "likes":x.get("likes"),
-              "last_modified":x.get("lastModified"),
-              "created_at":x.get("createdAt"),
-              "gated":x.get("gated"),
-              "disabled":x.get("disabled",False),
+        for item in rows:
+            repo_id=item.get("id")
+            if not repo_id or repo_id in records: continue
+            downloads=int(item.get("downloads") or 0)
+            if downloads < args.min_downloads: continue
+            tags=item.get("tags") or []
+            card=item.get("cardData") or {}
+            row_category=row_size(tags)
+            byte_size=bytes_from_card(card)
+            is_large=bool(row_category) or (byte_size is not None and byte_size >= 100_000_000)
+            if not is_large: continue
+
+            lower=(repo_id+" "+" ".join(tags)).lower()
+            evaluation_only=any(word in lower for word in BENCHMARK_WORDS) or "type:benchmark" in tags
+            modalities=[t.split(":",1)[1] for t in tags if t.startswith("modality:")]
+            languages=[t.split(":",1)[1] for t in tags if t.startswith("language:")]
+            records[repo_id]={
+              "id":repo_id,
+              "url":"https://huggingface.co/datasets/"+repo_id,
+              "discovered_by":query,
+              "downloads":downloads,
+              "likes":int(item.get("likes") or 0),
+              "last_modified":item.get("lastModified"),
               "license":card.get("license"),
-              "language_tags":[t for t in tags if t.startswith("language:")],
-              "modality_tags":[t for t in tags if any(k in t.lower() for k in ["audio","image","video","text","3d"])],
-              "task_tags":[t for t in tags if t.startswith("task_categories:") or t.startswith("task_ids:")],
-              "tags":tags[:80],
               "license_status":"needs_manual_review",
-              "training_status":"not_approved",
-              "notes":"Metadata discovery only. Review dataset card, upstream licenses, privacy, provenance, splits and terms before any use."
+              "row_size_category":row_category,
+              "reported_bytes":byte_size,
+              "large_data_screen":"passed",
+              "modalities":modalities,
+              "languages":languages[:80],
+              "gated":item.get("gated"),
+              "evaluation_only":evaluation_only,
+              "training_status":"evaluation_only" if evaluation_only else "not_approved",
+              "tags":tags[:100],
+              "notes":"Hub metadata discovery only. Audit the full dataset card, upstream licenses, privacy, provenance, splits, duplication and terms before any training use."
             }
-            if len(records)>=a.target: break
-        print(f"{q}: {len(records)}/{a.target}")
-        time.sleep(a.pause)
+            if len(records)>=args.target: break
+        print("DISCOVERY",query,"COUNT",len(records),flush=True)
+        if len(records)>=args.target: break
+        time.sleep(args.pause)
+
     result={
-      "catalog_name":"INFIN Dataset Discovery Catalog",
+      "catalog_name":"INFIN Large Dataset Catalog",
       "generated_at":datetime.now(timezone.utc).isoformat(),
-      "target":a.target,
+      "target":args.target,
       "count":len(records),
+      "complete":len(records)>=args.target,
       "source":"Hugging Face public Hub dataset metadata API",
-      "important":"This is a discovery catalogue, not a training approval list. No data payloads were downloaded.",
-      "datasets":list(records.values())
+      "screening_rule":"At least 1 million rows by size_categories OR at least 100 MB reported by dataset metadata.",
+      "important":"A large dataset is not automatically useful, licensed, safe, or approved for training. No payload files were downloaded.",
+      "datasets":list(records.values())[:args.target]
     }
-    with open(a.output,"w",encoding="utf-8") as f: json.dump(result,f,ensure_ascii=False,indent=2)
-    print("Wrote",a.output,"records:",len(records))
-    if len(records)<a.target:
-        print("NOTICE: fewer than target records were found; rerun later or add search queries.")
-if __name__=="__main__": main()
+    output=Path(args.output)
+    output.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding="utf-8")
+    print("CATALOG_FILE",str(output),"COUNT",result["count"],"COMPLETE",result["complete"],flush=True)
+    if not result["complete"]:
+        print("WARNING: Hub search did not return 1,000 qualifying repositories. Do not pad the list with fake or duplicate links.",flush=True)
+
+if __name__=="__main__":
+    main()
