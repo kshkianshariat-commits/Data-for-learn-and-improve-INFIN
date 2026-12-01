@@ -1,0 +1,6 @@
+{
+  "description": "Only datasets that passed full license, provenance, privacy, quality and split-leakage review may be listed here.",
+  "count": 0,
+  "datasets": [],
+  "status": "No datasets are approved for training yet. Do not train from the pending-review catalogues."
+}
