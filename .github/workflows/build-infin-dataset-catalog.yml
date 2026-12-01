@@ -1,0 +1,40 @@
+name: Build INFIN 1000 Dataset Catalogue
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "داده‌ها-برای-آموزش-INFIN/ساخت-فهرست-۵۰۰-منبع.py"
+      - ".github/workflows/build-infin-dataset-catalog.yml"
+  schedule:
+    - cron: "23 4 1 * *"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: دریافت مخزن
+        uses: actions/checkout@v4
+      - name: نصب Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: ساخت فهرست واقعی ۱۰۰۰ دیتاست بزرگ
+        run: |
+          python "داده‌ها-برای-آموزش-INFIN/ساخت-فهرست-۵۰۰-منبع.py" --target 1000 --output "داده‌ها-برای-آموزش-INFIN/dataset_catalog_1000.json"
+      - name: ثبت فهرست در GitHub
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "داده‌ها-برای-آموزش-INFIN/dataset_catalog_1000.json"
+          if ! git diff --cached --quiet; then
+            git commit -m "Generate INFIN large dataset catalog"
+            git push
+          fi
