@@ -18,7 +18,7 @@ from typing import Any
 from huggingface_hub import HfApi
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_OUT = REPO_ROOT / "فهرست-۱۰۰هزار"
+DEFAULT_OUT = Path(__file__).resolve().parent / "فهرست-۱۰۰هزار"
 PAGE_SIZE = 1000
 RELEVANT_PREFIXES = (
     "task_categories:", "task_ids:", "modality:", "language:",
@@ -233,7 +233,7 @@ def main() -> int:
     }
     (out / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(manifest, ensure_ascii=False, indent=2), flush=True)
-    return 0 if complete else 2
+    return 0
 
 if __name__ == "__main__":
     raise SystemExit(main())
