@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import re
 import sqlite3
 import sys
@@ -20,7 +21,7 @@ from typing import Any
 
 from huggingface_hub import HfApi
 
-REPO_ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_.-]*/[A-Za-z0-9][A-Za-z0-9_.-]*$")
+REPO_ID_RE = re.compile(r"^\S+/\S+$")
 
 def utc_now() -> str:
     return datetime.now(timezone.utc).isoformat()
@@ -48,7 +49,7 @@ def main() -> int:
         if old.exists():
             old.unlink()
 
-    db_path = out / ".seen.sqlite3"
+    db_path = Path("/tmp") / f"infin-hf-dataset-ids-{os.getpid()}.sqlite3"
     if db_path.exists():
         db_path.unlink()
     db = sqlite3.connect(db_path)
@@ -147,6 +148,10 @@ def main() -> int:
         close_shard()
         db.commit()
         db.close()
+        try:
+            db_path.unlink(missing_ok=True)
+        except OSError:
+            pass
 
     elapsed = round(time.monotonic() - started, 2)
     index_path = out / "index.txt"
