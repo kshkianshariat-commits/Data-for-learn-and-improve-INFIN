@@ -1,11 +1,11 @@
-name: Build INFIN 100k Dataset Discovery Catalogue
+name: Build ALL public Hugging Face dataset links
 
 on:
   workflow_dispatch:
   push:
     branches: [main]
     paths:
-      - "داده‌ها-برای-آموزش-INFIN/ساخت-فهرست-۱۰۰هزار-منبع.py"
+      - "داده‌ها-برای-آموزش-INFIN/ساخت-فهرست-تمام-دیتاست‌های-عمومی-HF.py"
       - ".github/workflows/build-infin-dataset-catalog.yml"
   schedule:
     - cron: "23 4 1 * *"
@@ -14,7 +14,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: infin-100k-dataset-catalog
+  group: infin-all-public-hf-datasets
   cancel-in-progress: false
 
 jobs:
@@ -30,18 +30,19 @@ jobs:
           python-version: "3.12"
       - name: نصب کتابخانه رسمی Hugging Face
         run: python -m pip install --upgrade huggingface_hub
-      - name: ساخت کاتالوگ ۱۰۰هزار نامزد دیتاست
+      - name: فهرست‌کردن تمام مخازن عمومی دیتاست
         run: |
-          python "داده‌ها-برای-آموزش-INFIN/ساخت-فهرست-۱۰۰هزار-منبع.py" \
-            --target 100000 \
-            --shard-size 1000 \
-            --output "داده‌ها-برای-آموزش-INFIN/فهرست-۱۰۰هزار"
-      - name: ثبت فهرست و manifest در GitHub
+          python "داده‌ها-برای-آموزش-INFIN/ساخت-فهرست-تمام-دیتاست‌های-عمومی-HF.py" \
+            --minimum-target 1000000 \
+            --shard-size 25000 \
+            --output "داده‌ها-برای-آموزش-INFIN/فهرست-تمام-دیتاست‌های-HF"
+      - name: ثبت همه لینک‌ها و manifest در GitHub
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "داده‌ها-برای-آموزش-INFIN/فهرست-۱۰۰هزار"
+          git add -f "داده‌ها-برای-آموزش-INFIN/فهرست-تمام-دیتاست‌های-HF"
           if ! git diff --cached --quiet; then
-            git commit -m "Generate INFIN 100k dataset discovery catalogue"
+            git commit -m "Index all public Hugging Face dataset repository links"
             git push
           fi
