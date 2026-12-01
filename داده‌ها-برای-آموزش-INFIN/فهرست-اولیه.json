@@ -451,83 +451,6 @@
     "provenance_status": "not_audited"
   },
   {
-    "id": "google-research-datasets/mbpp",
-    "url": "https://huggingface.co/datasets/google-research-datasets/mbpp",
-    "topic": "مسائل برنامه‌نویسی پایتون",
-    "kind": "کدنویسی/ارزیابی",
-    "stage": "evaluation",
-    "license_status": "needs_manual_review",
-    "license_note": "split ارزیابی از train جدا شود؛ مجوز بررسی شود",
-    "training_status": "evaluation_only",
-    "provenance_status": "not_audited"
-  },
-  {
-    "id": "openai/gsm8k",
-    "url": "https://huggingface.co/datasets/openai/gsm8k",
-    "topic": "مسائل ریاضی",
-    "kind": "ریاضی/ارزیابی",
-    "stage": "evaluation",
-    "license_status": "needs_manual_review",
-    "license_note": "split test فقط ارزیابی؛ مجوز بررسی شود",
-    "training_status": "evaluation_only",
-    "provenance_status": "not_audited"
-  },
-  {
-    "id": "HuggingFaceH4/MATH-500",
-    "url": "https://huggingface.co/datasets/HuggingFaceH4/MATH-500",
-    "topic": "مسائل ریاضی",
-    "kind": "ارزیابی",
-    "stage": "evaluation",
-    "license_status": "needs_manual_review",
-    "license_note": "فقط ارزیابی؛ وارد train نشود",
-    "training_status": "evaluation_only",
-    "provenance_status": "not_audited"
-  },
-  {
-    "id": "allenai/ai2_arc",
-    "url": "https://huggingface.co/datasets/allenai/ai2_arc",
-    "topic": "پرسش علمی",
-    "kind": "علم/ارزیابی",
-    "stage": "evaluation",
-    "license_status": "needs_manual_review",
-    "license_note": "CC-BY-SA-4.0 اعلام‌شده؛ test جدا",
-    "training_status": "evaluation_only",
-    "provenance_status": "not_audited"
-  },
-  {
-    "id": "cais/mmlu",
-    "url": "https://huggingface.co/datasets/cais/mmlu",
-    "topic": "دانش عمومی چندموضوعی",
-    "kind": "ارزیابی",
-    "stage": "evaluation",
-    "license_status": "needs_manual_review",
-    "license_note": "MIT اعلام‌شده؛ فقط ارزیابی و ضدنشت",
-    "training_status": "evaluation_only",
-    "provenance_status": "not_audited"
-  },
-  {
-    "id": "google-research-datasets/natural_questions",
-    "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions",
-    "topic": "پرسش و پاسخ",
-    "kind": "دانش/ارزیابی",
-    "stage": "evaluation",
-    "license_status": "needs_manual_review",
-    "license_note": "مجوز و splitها بررسی شود؛ test جدا",
-    "training_status": "evaluation_only",
-    "provenance_status": "not_audited"
-  },
-  {
-    "id": "rajpurkar/squad",
-    "url": "https://huggingface.co/datasets/rajpurkar/squad",
-    "topic": "پرسش و پاسخ",
-    "kind": "دانش/ارزیابی",
-    "stage": "evaluation",
-    "license_status": "needs_manual_review",
-    "license_note": "CC-BY-SA-4.0؛ split ارزیابی جدا",
-    "training_status": "evaluation_only",
-    "provenance_status": "not_audited"
-  },
-  {
     "id": "HuggingFaceM4/COCO",
     "url": "https://huggingface.co/datasets/HuggingFaceM4/COCO",
     "topic": "تصویر و کپشن",
@@ -605,28 +528,6 @@
     "provenance_status": "not_audited"
   },
   {
-    "id": "lmms-lab-encoder/llava-bench-in-the-wild",
-    "url": "https://huggingface.co/datasets/lmms-lab-encoder/llava-bench-in-the-wild",
-    "topic": "پرسش‌پاسخ چندوجهی",
-    "kind": "ارزیابی",
-    "stage": "evaluation",
-    "license_status": "needs_manual_review",
-    "license_note": "benchmark؛ فقط ارزیابی و حقوق تصاویر بررسی شود",
-    "training_status": "evaluation_only",
-    "provenance_status": "not_audited"
-  },
-  {
-    "id": "pixparse/docvqa-wds",
-    "url": "https://huggingface.co/datasets/pixparse/docvqa-wds",
-    "topic": "سند و پرسش‌پاسخ",
-    "kind": "OCR/بینایی",
-    "stage": "evaluation",
-    "license_status": "needs_manual_review",
-    "license_note": "MIT اعلام‌شده؛ split test فقط ارزیابی",
-    "training_status": "evaluation_only",
-    "provenance_status": "not_audited"
-  },
-  {
     "id": "howard-hou/OCR-VQA",
     "url": "https://huggingface.co/datasets/howard-hou/OCR-VQA",
     "topic": "OCR و پرسش‌پاسخ تصویری",
@@ -635,17 +536,6 @@
     "license_status": "needs_manual_review",
     "license_note": "مجوز و گزارش حقوق محتوا بررسی شود؛ فعلاً تأییدنشده",
     "training_status": "not_approved",
-    "provenance_status": "not_audited"
-  },
-  {
-    "id": "HuggingFaceM4/OK-VQA",
-    "url": "https://huggingface.co/datasets/HuggingFaceM4/OK-VQA",
-    "topic": "پرسش‌پاسخ تصویری",
-    "kind": "بینایی/ارزیابی",
-    "stage": "evaluation",
-    "license_status": "needs_manual_review",
-    "license_note": "benchmark؛ فقط ارزیابی و بررسی کارت",
-    "training_status": "evaluation_only",
     "provenance_status": "not_audited"
   },
   {
