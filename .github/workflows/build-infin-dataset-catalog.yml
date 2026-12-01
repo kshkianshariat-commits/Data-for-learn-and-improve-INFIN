@@ -5,7 +5,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "داده‌ها-برای-آموزش-INFIN/ساخت-فهرست-۵۰۰-منبع.py"
+      - "داده‌ها-برای-آموزش-INFIN/ساخت-فهرست-۱۰۰۰-منبع.py"
       - ".github/workflows/build-infin-dataset-catalog.yml"
   schedule:
     - cron: "23 4 1 * *"
@@ -26,7 +26,7 @@ jobs:
           python-version: "3.12"
       - name: ساخت فهرست واقعی ۱۰۰۰ دیتاست بزرگ
         run: |
-          python "داده‌ها-برای-آموزش-INFIN/ساخت-فهرست-۵۰۰-منبع.py" --target 1000 --output "داده‌ها-برای-آموزش-INFIN/dataset_catalog_1000.json"
+          python "داده‌ها-برای-آموزش-INFIN/ساخت-فهرست-۱۰۰۰-منبع.py" --target 1000 --output "داده‌ها-برای-آموزش-INFIN/dataset_catalog_1000.json"
       - name: ثبت فهرست در GitHub
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
