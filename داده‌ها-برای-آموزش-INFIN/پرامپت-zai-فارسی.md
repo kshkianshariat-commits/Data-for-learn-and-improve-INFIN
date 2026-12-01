@@ -8,7 +8,7 @@ https://github.com/kshkianshariat-commits/KianAI-mobile/blob/main/%D8%AF%D8%A7%D
 
 فایل‌های همراه:
 - فهرست-اولیه.json
-- ساخت-فهرست-۵۰۰-منبع.py
+- ساخت-فهرست-۱۰۰۰-منبع.py
 - سیاست-مجوز-و-کیفیت.md
 - README.md
 
