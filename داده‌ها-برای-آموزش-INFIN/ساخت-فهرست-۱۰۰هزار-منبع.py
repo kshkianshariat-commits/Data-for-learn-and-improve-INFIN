@@ -172,8 +172,8 @@ def main() -> int:
         # we stop as soon as the requested number of relevant unique repositories is reached.
         for info in api.list_datasets(
             limit=None,
-            full=True,
             sort="downloads",
+            expand=["cardData", "downloads", "likes", "lastModified", "gated", "private", "disabled", "usedStorage", "tags"],
         ):
             scanned += 1
             if args.max_scan and scanned > args.max_scan:
