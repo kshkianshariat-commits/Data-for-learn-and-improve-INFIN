@@ -1,0 +1,662 @@
+[
+  {
+    "id": "HuggingFaceFW/fineweb",
+    "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb",
+    "topic": "متن وب انگلیسی",
+    "kind": "متن پیش‌آموزش",
+    "license_status": "needs_manual_review",
+    "license_note": "ODC-By-1.0 (بررسی شرایط نسخه/اجزا لازم است)",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "HuggingFaceFW/fineweb-2",
+    "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2",
+    "topic": "متن وب چندزبانه",
+    "kind": "متن پیش‌آموزش",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت و مجوز هر زیرمجموعه",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "HuggingFaceFW/fineweb-edu",
+    "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu",
+    "topic": "متن آموزشی",
+    "kind": "متن پیش‌آموزش",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت و شرایط",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "allenai/dolma",
+    "url": "https://huggingface.co/datasets/allenai/dolma",
+    "topic": "متن متنوع",
+    "kind": "متن پیش‌آموزش",
+    "license_status": "needs_manual_review",
+    "license_note": "ODC-BY و مجوز اجزای منبع را بررسی کن",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "allenai/olmo-mix-1124",
+    "url": "https://huggingface.co/datasets/allenai/olmo-mix-1124",
+    "topic": "ترکیب متن",
+    "kind": "متن پیش‌آموزش",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت و اجزا",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "wikimedia/wikipedia",
+    "url": "https://huggingface.co/datasets/wikimedia/wikipedia",
+    "topic": "دانشنامه چندزبانه",
+    "kind": "متن/دانش",
+    "license_status": "needs_manual_review",
+    "license_note": "CC BY-SA؛ شرایط نسخه و زبان بررسی شود",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "c4",
+    "url": "https://huggingface.co/datasets/c4",
+    "topic": "متن وب انگلیسی",
+    "kind": "متن پیش‌آموزش",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "mc4",
+    "url": "https://huggingface.co/datasets/mc4",
+    "topic": "متن وب چندزبانه",
+    "kind": "متن پیش‌آموزش",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت و زبان‌ها",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "oscar",
+    "url": "https://huggingface.co/datasets/oscar",
+    "topic": "متن وب چندزبانه",
+    "kind": "متن پیش‌آموزش",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت و مجوز upstream",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "uonlp/CulturaX",
+    "url": "https://huggingface.co/datasets/uonlp/CulturaX",
+    "topic": "متن چندزبانه",
+    "kind": "متن پیش‌آموزش",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت و شرایط اجزا",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "mshojaei77/PersianCorpus_merged",
+    "url": "https://huggingface.co/datasets/mshojaei77/PersianCorpus_merged",
+    "topic": "متن فارسی",
+    "kind": "متن فارسی",
+    "license_status": "needs_manual_review",
+    "license_note": "MIT اعلام‌شده؛ مجوز اجزای ادغام‌شده جداگانه بررسی شود",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "ali619/corpus-dataset-normalized-for-persian-farsi",
+    "url": "https://huggingface.co/datasets/ali619/corpus-dataset-normalized-for-persian-farsi",
+    "topic": "متن فارسی",
+    "kind": "متن فارسی",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "ali619/corpus-dataset-normalized-for-persian-and-english",
+    "url": "https://huggingface.co/datasets/ali619/corpus-dataset-normalized-for-persian-and-english",
+    "topic": "متن فارسی/انگلیسی",
+    "kind": "متن چندزبانه",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "Thomcles/Persian-Farsi-Speech",
+    "url": "https://huggingface.co/datasets/Thomcles/Persian-Farsi-Speech",
+    "topic": "گفتار فارسی",
+    "kind": "صوت/متن",
+    "license_status": "needs_manual_review",
+    "license_note": "CC-BY-4.0؛ دسترسی ممکن است gated باشد",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "pymmdrza/PERSIAN_FARSI_NARRATION",
+    "url": "https://huggingface.co/datasets/pymmdrza/PERSIAN_FARSI_NARRATION",
+    "topic": "گفتار فارسی",
+    "kind": "صوت/متن",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "mmahdi-sz/persian-conversational-audio-raw",
+    "url": "https://huggingface.co/datasets/mmahdi-sz/persian-conversational-audio-raw",
+    "topic": "گفتار مکالمه‌ای فارسی",
+    "kind": "صوت",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت و حریم خصوصی",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "TahaEsmaeili/persian-stt-v5d-data",
+    "url": "https://huggingface.co/datasets/TahaEsmaeili/persian-stt-v5d-data",
+    "topic": "بازشناسی گفتار فارسی",
+    "kind": "صوت/متن",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "MohammadJRanjbar/ParsVoice",
+    "url": "https://huggingface.co/datasets/MohammadJRanjbar/ParsVoice",
+    "topic": "گفتار فارسی",
+    "kind": "صوت",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "MahtaFetrat/Mana-TTS",
+    "url": "https://huggingface.co/datasets/MahtaFetrat/Mana-TTS",
+    "topic": "تبدیل متن به گفتار فارسی",
+    "kind": "صوت/متن",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "mozilla-foundation/common_voice_17_0",
+    "url": "https://huggingface.co/datasets/mozilla-foundation/common_voice_17_0",
+    "topic": "گفتار چندزبانه",
+    "kind": "صوت/متن",
+    "license_status": "needs_manual_review",
+    "license_note": "CC0؛ نسخه/زبان را بررسی کن",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "openslr/librispeech_asr",
+    "url": "https://huggingface.co/datasets/openslr/librispeech_asr",
+    "topic": "گفتار انگلیسی",
+    "kind": "صوت/متن",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی شرایط OpenSLR",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "speechcolab/gigaspeech",
+    "url": "https://huggingface.co/datasets/speechcolab/gigaspeech",
+    "topic": "گفتار انگلیسی",
+    "kind": "صوت/متن",
+    "license_status": "needs_manual_review",
+    "license_note": "مجوز و شرایط دسترسی را بررسی کن",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "facebook/voxpopuli",
+    "url": "https://huggingface.co/datasets/facebook/voxpopuli",
+    "topic": "گفتار چندزبانه",
+    "kind": "صوت/متن",
+    "license_status": "needs_manual_review",
+    "license_note": "CC0 اعلام‌شده؛ کارت را بررسی کن",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "google/fleurs",
+    "url": "https://huggingface.co/datasets/google/fleurs",
+    "topic": "گفتار چندزبانه",
+    "kind": "صوت/متن",
+    "license_status": "needs_manual_review",
+    "license_note": "CC-BY-4.0؛ شرایط هر زبان",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "EleutherAI/proof-pile-2",
+    "url": "https://huggingface.co/datasets/EleutherAI/proof-pile-2",
+    "topic": "ریاضی/متن علمی",
+    "kind": "ریاضی/علم",
+    "license_status": "needs_manual_review",
+    "license_note": "مجوز اجزای مختلف یکسان نیست",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "open-web-math/open-web-math",
+    "url": "https://huggingface.co/datasets/open-web-math/open-web-math",
+    "topic": "ریاضی",
+    "kind": "ریاضی",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت و upstream",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "AI4Math/MathPile",
+    "url": "https://huggingface.co/datasets/AI4Math/MathPile",
+    "topic": "ریاضی/علم",
+    "kind": "ریاضی",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "HuggingFaceH4/ultrafeedback_binarized",
+    "url": "https://huggingface.co/datasets/HuggingFaceH4/ultrafeedback_binarized",
+    "topic": "ترجیحات/دستور",
+    "kind": "پس‌آموزش",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی مجوز و منشأ پاسخ‌ها",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "HuggingFaceH4/ultrachat_200k",
+    "url": "https://huggingface.co/datasets/HuggingFaceH4/ultrachat_200k",
+    "topic": "گفت‌وگو",
+    "kind": "پس‌آموزش",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "Open-Orca/OpenOrca",
+    "url": "https://huggingface.co/datasets/Open-Orca/OpenOrca",
+    "topic": "دستور/گفت‌وگو",
+    "kind": "پس‌آموزش",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی مجوز و منشأ داده",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "tatsu-lab/alpaca",
+    "url": "https://huggingface.co/datasets/tatsu-lab/alpaca",
+    "topic": "دستور",
+    "kind": "پس‌آموزش",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی مجوز و منشأ داده‌های مصنوعی",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "teknium/OpenHermes-2.5",
+    "url": "https://huggingface.co/datasets/teknium/OpenHermes-2.5",
+    "topic": "دستور/گفت‌وگو",
+    "kind": "پس‌آموزش",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت و مجوز اجزا",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "HuggingFaceH4/no_robots",
+    "url": "https://huggingface.co/datasets/HuggingFaceH4/no_robots",
+    "topic": "دستور",
+    "kind": "پس‌آموزش",
+    "license_status": "needs_manual_review",
+    "license_note": "CC-BY-4.0 اعلام‌شده؛ کارت را بررسی کن",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "bigcode/the-stack",
+    "url": "https://huggingface.co/datasets/bigcode/the-stack",
+    "topic": "کد چندزبانه",
+    "kind": "کدنویسی",
+    "license_status": "needs_manual_review",
+    "license_note": "مجوزهای upstream متنوع؛ استفاده فقط پس از ممیزی",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "bigcode/starcoderdata",
+    "url": "https://huggingface.co/datasets/bigcode/starcoderdata",
+    "topic": "کد",
+    "kind": "کدنویسی",
+    "license_status": "needs_manual_review",
+    "license_note": "مجوز/شرایط منبع و فیلترها بررسی شود",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "code_search_net",
+    "url": "https://huggingface.co/datasets/code_search_net",
+    "topic": "کد و توضیح",
+    "kind": "کدنویسی",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "google-research-datasets/mbpp",
+    "url": "https://huggingface.co/datasets/google-research-datasets/mbpp",
+    "topic": "مسائل برنامه‌نویسی پایتون",
+    "kind": "کدنویسی/ارزیابی",
+    "license_status": "needs_manual_review",
+    "license_note": "برای train فقط بخش مجاز؛ test جدا",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "openai/gsm8k",
+    "url": "https://huggingface.co/datasets/openai/gsm8k",
+    "topic": "مسائل ریاضی",
+    "kind": "ریاضی/ارزیابی",
+    "license_status": "needs_manual_review",
+    "license_note": "test را از train جدا نگه دار",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "HuggingFaceH4/MATH-500",
+    "url": "https://huggingface.co/datasets/HuggingFaceH4/MATH-500",
+    "topic": "ریاضی",
+    "kind": "ارزیابی",
+    "license_status": "needs_manual_review",
+    "license_note": "فقط ارزیابی؛ وارد train نشود",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "allenai/ai2_arc",
+    "url": "https://huggingface.co/datasets/allenai/ai2_arc",
+    "topic": "پرسش علمی",
+    "kind": "علم/ارزیابی",
+    "license_status": "needs_manual_review",
+    "license_note": "test جدا نگه دار",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "cais/mmlu",
+    "url": "https://huggingface.co/datasets/cais/mmlu",
+    "topic": "دانش عمومی",
+    "kind": "ارزیابی",
+    "license_status": "needs_manual_review",
+    "license_note": "test جدا نگه دار",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "google-research-datasets/natural_questions",
+    "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions",
+    "topic": "پرسش و پاسخ",
+    "kind": "دانش/ارزیابی",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت و split",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "rajpurkar/squad",
+    "url": "https://huggingface.co/datasets/rajpurkar/squad",
+    "topic": "پرسش و پاسخ",
+    "kind": "دانش/ارزیابی",
+    "license_status": "needs_manual_review",
+    "license_note": "CC-BY-SA؛ split ارزیابی جدا",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "HuggingFaceM4/COCO",
+    "url": "https://huggingface.co/datasets/HuggingFaceM4/COCO",
+    "topic": "تصویر و کپشن",
+    "kind": "بینایی/متن",
+    "license_status": "needs_manual_review",
+    "license_note": "شرایط تصاویر و کپشن‌ها بررسی شود",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "nlphuji/flickr30k",
+    "url": "https://huggingface.co/datasets/nlphuji/flickr30k",
+    "topic": "تصویر و کپشن",
+    "kind": "بینایی/متن",
+    "license_status": "needs_manual_review",
+    "license_note": "شرایط داده/تصویر بررسی شود",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "laion/laion2B-en",
+    "url": "https://huggingface.co/datasets/laion/laion2B-en",
+    "topic": "تصویر و متن",
+    "kind": "بینایی/متن",
+    "license_status": "needs_manual_review",
+    "license_note": "URLها و شرایط حقوقی تصاویر را بررسی کن",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "imagenet-1k",
+    "url": "https://huggingface.co/datasets/imagenet-1k",
+    "topic": "تصویر",
+    "kind": "بینایی",
+    "license_status": "needs_manual_review",
+    "license_note": "مجوز/دسترسی محدود؛ فقط با مجوز مناسب",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "cifar100",
+    "url": "https://huggingface.co/datasets/cifar100",
+    "topic": "تصویر",
+    "kind": "بینایی",
+    "license_status": "needs_manual_review",
+    "license_note": "MIT اعلام‌شده؛ کارت را بررسی کن",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "food101",
+    "url": "https://huggingface.co/datasets/food101",
+    "topic": "تصویر",
+    "kind": "بینایی",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت و حقوق تصاویر",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "HuggingFaceM4/ChartQA",
+    "url": "https://huggingface.co/datasets/HuggingFaceM4/ChartQA",
+    "topic": "نمودار و پرسش‌پاسخ",
+    "kind": "بینایی/متن",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "lmms-lab/llava-bench-in-the-wild",
+    "url": "https://huggingface.co/datasets/lmms-lab/llava-bench-in-the-wild",
+    "topic": "بینایی/پرسش‌پاسخ",
+    "kind": "ارزیابی",
+    "license_status": "needs_manual_review",
+    "license_note": "فقط ارزیابی؛ حقوق تصاویر بررسی شود",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "HuggingFaceH4/visual_qa",
+    "url": "https://huggingface.co/datasets/HuggingFaceH4/visual_qa",
+    "topic": "پرسش‌پاسخ تصویری",
+    "kind": "بینایی/متن",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "HuggingFaceM4/DocVQA",
+    "url": "https://huggingface.co/datasets/HuggingFaceM4/DocVQA",
+    "topic": "سند و پرسش‌پاسخ",
+    "kind": "OCR/بینایی",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت و مجوز اسناد",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "HuggingFaceM4/ocrvqa",
+    "url": "https://huggingface.co/datasets/HuggingFaceM4/ocrvqa",
+    "topic": "OCR",
+    "kind": "OCR/بینایی",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "HuggingFaceM4/ OK-VQA",
+    "url": "https://huggingface.co/datasets/HuggingFaceM4/OK-VQA",
+    "topic": "دانش تصویری",
+    "kind": "بینایی/ارزیابی",
+    "license_status": "needs_manual_review",
+    "license_note": "فقط ارزیابی و بررسی کارت",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "HuggingFaceH4/llava-instruct-mix",
+    "url": "https://huggingface.co/datasets/HuggingFaceH4/llava-instruct-mix",
+    "topic": "دستور چندوجهی",
+    "kind": "بینایی/متن",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی منشأ و مجوز تصاویر",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "HuggingFaceM4/VideoBench",
+    "url": "https://huggingface.co/datasets/HuggingFaceM4/VideoBench",
+    "topic": "ویدئو",
+    "kind": "ویدئو/ارزیابی",
+    "license_status": "needs_manual_review",
+    "license_note": "فقط ارزیابی و حقوق ویدئو بررسی شود",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "ActivityNet/ActivityNet",
+    "url": "https://huggingface.co/datasets/ActivityNet/ActivityNet",
+    "topic": "درک فعالیت ویدئویی",
+    "kind": "ویدئو",
+    "license_status": "needs_manual_review",
+    "license_note": "شرایط دسترسی/مجوز بررسی شود",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "webvid",
+    "url": "https://huggingface.co/datasets/webvid",
+    "topic": "ویدئو و متن",
+    "kind": "ویدئو/متن",
+    "license_status": "needs_manual_review",
+    "license_note": "شرایط و حقوق محتوا بررسی شود",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "ego4d/ego4d",
+    "url": "https://huggingface.co/datasets/ego4d/ego4d",
+    "topic": "ویدئوی اول‌شخص",
+    "kind": "ویدئو",
+    "license_status": "needs_manual_review",
+    "license_note": "دسترسی/مجوز/حریم خصوصی بررسی شود",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "nvidia/PhysicalAI-Human-1M-100K",
+    "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K",
+    "topic": "حرکت انسان",
+    "kind": "ویدئو/حرکت",
+    "license_status": "needs_manual_review",
+    "license_note": "مجوز و حریم خصوصی بررسی شود",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "IFM/Math-Reasoning",
+    "url": "https://huggingface.co/datasets/IFM/Math-Reasoning",
+    "topic": "استدلال ریاضی",
+    "kind": "ریاضی",
+    "license_status": "needs_manual_review",
+    "license_note": "Apache-2.0 اعلام‌شده؛ کارت را بررسی کن",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "IFM/Code-Reasoning",
+    "url": "https://huggingface.co/datasets/IFM/Code-Reasoning",
+    "topic": "استدلال کدنویسی",
+    "kind": "کدنویسی",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "IFM/TxT360-v2",
+    "url": "https://huggingface.co/datasets/IFM/TxT360-v2",
+    "topic": "متن و پرسش‌پاسخ",
+    "kind": "متن پیش‌آموزش",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت و شرایط اجزا",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "IFM/SFT-Reasoning",
+    "url": "https://huggingface.co/datasets/IFM/SFT-Reasoning",
+    "topic": "دستور و استدلال",
+    "kind": "پس‌آموزش",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  },
+  {
+    "id": "IFM/Pretrain-Behaviors",
+    "url": "https://huggingface.co/datasets/IFM/Pretrain-Behaviors",
+    "topic": "رفتارهای پیش‌آموزش",
+    "kind": "متن پیش‌آموزش",
+    "license_status": "needs_manual_review",
+    "license_note": "بررسی کارت",
+    "source": "curated_seed",
+    "training_status": "not_approved"
+  }
+]
