@@ -1,27 +1,21 @@
 # داده‌ها برای آموزش INFIN
 
-این پوشه مرکز فهرست‌برداری، ممیزی و آماده‌سازی منابع داده برای پروژه INFIN است.
+این پوشه مرکز گردآوری لینک‌ها، ممیزی و آماده‌سازی منابع داده برای پروژه INFIN است.
 
-## لینک‌های مرکزی
-- **پوشه:** https://github.com/kshkianshariat-commits/KianAI-mobile/tree/main/%D8%AF%D8%A7%D8%AF%D9%87%E2%80%8C%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-INFIN
-- **فهرست اولیه ۶۶ منبع:** https://github.com/kshkianshariat-commits/KianAI-mobile/blob/main/%D8%AF%D8%A7%D8%AF%D9%87%E2%80%8C%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-INFIN/%D9%81%D9%87%D8%B1%D8%B3%D8%AA-%D8%A7%D9%88%D9%84%DB%8C%D9%87.json
-- **کاتالوگ هدف ۱۰۰٬۰۰۰ منبع (پس از اجرای موفق workflow):** https://github.com/kshkianshariat-commits/KianAI-mobile/tree/main/%D8%AF%D8%A7%D8%AF%D9%87%E2%80%8C%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-INFIN/%D9%81%D9%87%D8%B1%D8%B3%D8%AA-۱۰۰%D9%87%D8%B2%D8%A7%D8%B1
-- **سازندهٔ کاتالوگ ۱۰۰هزار:** https://github.com/kshkianshariat-commits/KianAI-mobile/blob/main/%D8%AF%D8%A7%D8%AF%D9%87%E2%80%8C%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-INFIN/%D8%B3%D8%A7%D8%AE%D8%AA-%D9%81%D9%87%D8%B1%D8%B3%D8%AA-۱۰۰%D9%87%D8%B2%D8%A7%D8%B1-%D9%85%D9%86%D8%A8%D8%B9.py
-- **راهنمای z.ai برای کاتالوگ ۱۰۰هزار:** https://github.com/kshkianshariat-commits/KianAI-mobile/blob/main/%D8%AF%D8%A7%D8%AF%D9%87%E2%80%8C%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-INFIN/%D9%BE%D8%B1%D8%A7%D9%85%D9%BE%D8%AA-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%DA%A9%D8%A7%D8%AA%D8%A7%D9%84%D9%88%DA%AF-۱۰۰%D9%87%D8%B2%D8%A7%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-zai.md
-- **سازنده فهرست ۱۰۰٬۰۰۰تایی:** https://github.com/kshkianshariat-commits/KianAI-mobile/blob/main/%D8%AF%D8%A7%D8%AF%D9%87%E2%80%8C%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-INFIN/%D8%B3%D8%A7%D8%AE%D8%AA-%D9%81%D9%87%D8%B1%D8%B3%D8%AA-%DB%B5%DB%B0%DB%B0-%D9%85%D9%86%D8%A8%D8%B9.py
-- **پرامپت فارسی z.ai:** https://github.com/kshkianshariat-commits/KianAI-mobile/blob/main/%D8%AF%D8%A7%D8%AF%D9%87%E2%80%8C%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-INFIN/%D9%BE%D8%B1%D8%A7%D9%85%D9%BE%D8%AA-zai-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C.md
-- **سیاست مجوز و کیفیت:** https://github.com/kshkianshariat-commits/KianAI-mobile/blob/main/%D8%AF%D8%A7%D8%AF%D9%87%E2%80%8C%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-INFIN/%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA-%D9%85%D8%AC%D9%88%D8%B2-%D9%88-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA.md
+## مهم‌ترین بخش: فهرست عمومی Hugging Face
+- **پوشهٔ لینک‌های تمام مخازن عمومی Dataset:** https://github.com/kshkianshariat-commits/KianAI-mobile/tree/main/%D8%AF%D8%A7%D8%AF%D9%87%E2%80%8C%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-INFIN/%D9%81%D9%87%D8%B1%D8%B3%D8%AA-%D8%AA%D9%85%D8%A7%D9%85-%D8%AF%DB%8C%D8%AA%D8%A7%D8%B3%D8%AA%E2%80%8C%D9%87%D8%A7%DB%8C-HF
+- **راهنمای z.ai برای استفاده از همهٔ لینک‌ها:** https://github.com/kshkianshariat-commits/KianAI-mobile/blob/main/%D8%AF%D8%A7%D8%AF%D9%87%E2%80%8C%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-INFIN/%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D8%AA%D9%85%D8%A7%D9%85-%D9%84%DB%8C%D9%86%DA%A9%E2%80%8C%D9%87%D8%A7%DB%8C-HF-%D8%AF%D8%B1-zai.md
+- **سازندهٔ پیمایش کامل Hub:** https://github.com/kshkianshariat-commits/KianAI-mobile/blob/main/%D8%AF%D8%A7%D8%AF%D9%87%E2%80%8C%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-INFIN/%D8%B3%D8%A7%D8%AE%D8%AA-%D9%81%D9%87%D8%B1%D8%B3%D8%AA-%D8%AA%D9%85%D8%A7%D9%85-%D8%AF%DB%8C%D8%AA%D8%A7%D8%B3%D8%AA%E2%80%8C%D9%87%D8%A7%DB%8C-%D8%B9%D9%85%D9%88%D9%85%DB%8C-HF.py
+- **صفحهٔ اجرای خودکار:** https://github.com/kshkianshariat-commits/KianAI-mobile/actions/workflows/build-infin-dataset-catalog.yml
 
-## تعریف «دیتاست بزرگ»
-اسکریپت فقط مخزن‌هایی را وارد کاتالوگ هدف می‌کند که متادیتای Hub حداقل ۱ میلیون ردیف یا دست‌کم ۱۰۰ مگابایت داده/دانلود گزارش کند. این معیار، غربال اولیه اندازه است و به‌تنهایی کیفیت یا حجم واقعی قابل استفاده را تضمین نمی‌کند.
+## منابع قبلی
+- **فهرست اولیهٔ ۶۶ منبع:** https://github.com/kshkianshariat-commits/KianAI-mobile/blob/main/%D8%AF%D8%A7%D8%AF%D9%87%E2%80%8C%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-INFIN/%D9%81%D9%87%D8%B1%D8%B3%D8%AA-%D8%A7%D9%88%D9%84%DB%8C%D9%87.json
+- **کاتالوگ غربال‌شدهٔ قبلی (حداکثر ۱۰۰۰، خروجی واقعی قبلی ۶۶۴):** https://github.com/kshkianshariat-commits/KianAI-mobile/blob/main/%D8%AF%D8%A7%D8%AF%D9%87%E2%80%8C%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-INFIN/dataset_catalog_1000.json
 
-## ساخت خودکار کاتالوگ ۱۰۰٬۰۰۰تایی
-فایل workflow در مسیر `.github/workflows/build-infin-dataset-catalog.yml` با هر تغییر اسکریپت، اجرای دستی از تب Actions یا برنامه ماهانه اجرا می‌شود و خروجی واقعی را به همین پوشه commit می‌کند.
-اگر Hub کمتر از ۱۰۰٬۰۰۰ منبع واجد معیار برگرداند، عدد واقعی گزارش می‌شود؛ هیچ لینک ساختگی یا تکراری برای پرکردن عدد اضافه نمی‌شود.
+## تعریف و محدودیت
+کاتالوگ جدید همهٔ مخازن عمومی Dataset را که API رسمی Hugging Face هنگام پیمایش برمی‌گرداند فهرست می‌کند؛ برای این مرحله هیچ فیلتر موضوعی یا حجمی اعمال نمی‌شود. این فهرست شامل مخازن خصوصی، حذف‌شده یا دیگر فهرست‌نشده نیست و ممکن است شامل مخازن gated باشد.
 
-## وضعیت
-- سازندهٔ جدید ۱۰۰٬۰۰۰تایی و workflow بخش‌بندی‌شده ثبت شده‌اند؛ خروجی نهایی فقط پس از اجرای موفق GitHub Actions تأیید می‌شود.
-- فهرست اولیه ۶۶ شناسه دیتاست ثبت شده است.
-- کاتالوگ ۱۰۰۰تایی تا زمان اجرای موفق workflow هنوز تولیدشده محسوب نمی‌شود.
-- هیچ فایل حجیم دیتاستی به GitHub آپلود نمی‌شود؛ فقط لینک و metadata ثبت می‌شود.
-- مجوز، منشأ، حریم خصوصی، splitها، تکراری‌ها و آلودگی داده باید پیش از استفاده بررسی شوند.
+**وجود لینک به معنی مناسب‌بودن دیتاست برای آموزش نیست.** باید محتوا، مجوز، منشأ، حریم خصوصی، کیفیت، تکراری‌ها و آلودگی ارزیابی بررسی شوند. مجموعه‌های benchmark/test نباید وارد دادهٔ آموزش شوند.
+
+## وضعیت تولید
+فایل‌های نهایی در پوشهٔ بالا پس از اجرای workflow ساخته می‌شوند. فقط وقتی `manifest.json` مقدار `enumeration_complete: true` دارد و شمارش `unique_dataset_repository_links` بررسی شده، می‌توان گفت کل پیمایش عمومی کامل شده است. هیچ payload دیتاستی به GitHub آپلود نمی‌شود؛ خروجی فقط لینک و اطلاعات شمارش است.
