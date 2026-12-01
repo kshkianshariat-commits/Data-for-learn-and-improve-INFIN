@@ -44,5 +44,7 @@ jobs:
           git add -f "داده‌ها-برای-آموزش-INFIN/فهرست-تمام-دیتاست‌های-HF"
           if ! git diff --cached --quiet; then
             git commit -m "Index all public Hugging Face dataset repository links"
-            git push
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
           fi
